@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-11-30",
   "final": {
-    "modelCount": 2877,
+    "modelCount": 2878,
     "companyCount": 66,
     "sourceCounts": {
       "curated": 21,
-      "openrouter": 393,
-      "huggingface": 2463
+      "openrouter": 391,
+      "huggingface": 2466
     },
     "lifecycleCounts": {
-      "stable": 2778,
-      "preview": 82,
-      "deprecated": 17
+      "stable": 2777,
+      "preview": 83,
+      "deprecated": 18
     }
   },
   "intake": {
@@ -22,33 +22,33 @@
       "duplicates": 0
     },
     "openrouter": {
-      "examined": 477,
-      "accepted": 393,
-      "rejected": 74,
+      "examined": 472,
+      "accepted": 391,
+      "rejected": 71,
       "duplicates": 10
     },
     "huggingface": {
-      "examined": 3407,
-      "accepted": 2463,
+      "examined": 3408,
+      "accepted": 2466,
       "rejected": 914,
-      "duplicates": 30
+      "duplicates": 28
     }
   },
   "excludedByLimit": 0,
   "companyCounts": {
     "EleutherAI": 300,
-    "NVIDIA": 258,
+    "NVIDIA": 257,
     "Allen Institute for AI": 239,
-    "Alibaba": 160,
+    "Alibaba": 159,
     "Microsoft": 157,
     "OpenAI": 108,
     "IBM": 108,
     "DeepSeek": 79,
-    "Zhipu AI": 78,
+    "Zhipu AI": 77,
     "OpenBMB": 76,
     "Nous Research": 75,
+    "InclusionAI": 72,
     "Google DeepMind": 71,
-    "InclusionAI": 71,
     "TII": 60,
     "H2O.ai": 58,
     "Tokyo Tech": 58,
@@ -64,25 +64,25 @@
     "SCB 10X": 33,
     "BigCode": 30,
     "Rinna": 29,
+    "SpeakLeash": 29,
     "ByteDance": 28,
-    "SpeakLeash": 28,
-    "Mistral AI": 25,
+    "Mistral AI": 27,
     "01.AI": 25,
     "TinyLlama": 23,
     "Preferred Networks": 22,
-    "Moonshot AI": 20,
     "Xiaomi": 19,
     "Amazon": 19,
+    "Moonshot AI": 18,
+    "Upstage": 18,
     "MiniMax": 17,
     "Apple": 17,
-    "Upstage": 16,
     "Stanford CRFM": 15,
     "LG AI Research": 14,
     "SB Intuitions": 13,
     "StepFun": 11,
-    "Swiss AI": 11,
     "SK Telecom": 11,
     "Baichuan": 11,
+    "Swiss AI": 11,
     "Poolside": 10,
     "xAI": 9,
     "Sarvam AI": 7,
